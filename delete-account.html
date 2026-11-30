@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>刪除帳號與雲端資料 Account &amp; Data Deletion｜隨行工具 RoamKit</title>
+  <style>
+    :root {
+      --primary: #0F766E;
+      --primary-soft: #E8F4F2;
+      --danger: #C4453E;
+      --danger-soft: #FBECEB;
+      --bg: #F7F8F6;
+      --surface: #FFFFFF;
+      --ink: #18211F;
+      --muted: #5F6D6A;
+      --divider: #E5EAE8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    a { color: var(--primary); }
+    .container { max-width: 780px; margin: 0 auto; padding: 28px 20px 60px; }
+    .topbar { margin-bottom: 20px; font-size: 14px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--divider);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 25px; margin-bottom: 8px; }
+    h2 { font-size: 17px; margin: 20px 0 8px; color: var(--primary); }
+    p, li { font-size: 14.5px; }
+    ol, ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .btn-danger {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--danger);
+      color: #fff;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .btn-danger:hover { opacity: 0.92; text-decoration: none; }
+    .note {
+      background: var(--danger-soft);
+      color: #7F1D1D;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a href="index.html">← 返回隨行工具 RoamKit 首頁</a> ｜ <a href="privacy.html">隱私權政策</a>
+    </div>
+
+    <article class="card">
+      <h1>刪除帳號與雲端資料（Account &amp; Data Deletion）</h1>
+      <div class="meta">
+        應用程式：隨行工具 RoamKit（<code>com.sylushcl.roamkit</code>）｜開發者聯絡信箱：<a href="mailto:sylushcl@gmail.com">sylushcl@gmail.com</a>
+      </div>
+
+      <p>您可以透過以下任一方式永久刪除您在「隨行工具（RoamKit）」建立的帳號與所有關聯雲端資料：</p>
+
+      <h2>方式一：於 App 內即時自行刪除（最快速）</h2>
+      <ol>
+        <li>開啟手機中的 <strong>隨行工具（RoamKit）</strong> 並登入您的帳號。</li>
+        <li>點擊主畫面右上角的 <strong>帳號頭像</strong> 進入「帳號與同步」。</li>
+        <li>滑動至頁面最下方，點擊 <strong>「進階帳號管理」</strong>。</li>
+        <li>點選 <strong>「永久刪除帳號與雲端資料」</strong> 並完成二次確認，系統將立即清除您的帳號與資料。</li>
+      </ol>
+
+      <h2>方式二：透過網頁／電子郵件申請刪除（未安裝 App 亦適用）</h2>
+      <p>若您已解除安裝本應用程式，請使用您註冊時的電子郵件寄信給我們申請永久刪除，我們將於驗證身分後 <strong>7 個工作天內</strong> 完成全部雲端資料清除並回信通知：</p>
+      <a class="btn-danger" href="mailto:sylushcl@gmail.com?subject=%5BRoamKit%5D%20Account%20%26%20Data%20Deletion%20Request&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E8%A6%81%E7%94%B3%E8%AB%8B%E6%B0%B8%E4%B9%85%E5%88%AA%E9%99%A4%E9%9A%A8%E8%A1%8C%E5%B7%A5%E5%85%B7%EF%BC%88RoamKit%EF%BC%89%E5%B8%B3%E8%99%9F%E8%88%87%E5%85%A8%E9%83%A8%E9%9B%B2%E7%AB%AF%E8%B3%87%E6%96%99%E3%80%82%0A%0A%E8%A8%BB%E5%86%8A%E4%BF%A1%E7%AE%B1%20%2F%20Registered%20Email%3A%20%0A%E7%99%BB%E5%85%A5%E6%96%B9%E5%BC%8F%20(Email%20or%20Google)%3A%20">
+        寄信申請永久刪除帳號（sylushcl@gmail.com）
+      </a>
+
+      <h2>刪除範圍與資料保留說明</h2>
+      <ul>
+        <li><strong>將永久刪除且無法復原的資料</strong>：帳號驗證身分（UID、Email、顯示名稱）、個人大頭貼設定、所有雲端記帳本與收支細項、所有自訂隨行清單與項目、所有雲端計算歷史紀錄。</li>
+        <li><strong>可能依法保留的資料</strong>：透過 Google Play 商店完成的歷史訂閱交易收據與稅務憑證由 Google Play 依其法定與平台規範保存，不受本應用程式刪除帳號影響。</li>
+      </ul>
+
+      <div class="note">
+        <strong>提醒（Pro 訂閱用戶）：</strong>刪除帳號不會自動取消 Google Play 商店的自動續訂方案。若您仍有進行中的 Pro 訂閱，請務必同時前往 <strong>Google Play 商店 → 付款與訂閱</strong> 取消自動續訂，以免下期繼續扣款。
+      </div>
+    </article>
+
+    <article class="card">
+      <h1>English Summary — Account &amp; Data Deletion</h1>
+      <p>Users of <strong>RoamKit</strong> (<code>com.sylushcl.roamkit</code>) can permanently delete their account and all associated cloud data in two ways:</p>
+      <ol>
+        <li><strong>In-App (Instant):</strong> Open RoamKit → tap the top-right profile avatar → scroll to the bottom and tap <strong>Advanced Account Management (進階帳號管理)</strong> → <strong>Permanently Delete Account &amp; Cloud Data</strong>.</li>
+        <li><strong>Via Email (No App Required):</strong> Send a deletion request from your registered email address to <a href="mailto:sylushcl@gmail.com">sylushcl@gmail.com</a> with subject <code>[RoamKit] Account &amp; Data Deletion Request</code>. We will verify ownership and permanently delete all cloud records (account profile, avatar settings, ledger books/entries, checklists, and calculation history) within <strong>7 business days</strong>.</li>
+      </ol>
+      <p>Google Play subscription billing records remain managed by Google Play per statutory requirements. Active Google Play subscriptions should be canceled separately in Google Play → Payments &amp; Subscriptions.</p>
+    </article>
+  </div>
+</body>
+</html>

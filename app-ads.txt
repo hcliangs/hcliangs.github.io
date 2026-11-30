@@ -1,0 +1,4 @@
+# RoamKit (com.sylushcl.roamkit) Authorized Sellers for Apps (app-ads.txt)
+# After your Google AdMob account is created, replace the line below with your exact
+# AdMob publisher ID line from AdMob Console -> Apps -> View all apps -> app-ads.txt:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
